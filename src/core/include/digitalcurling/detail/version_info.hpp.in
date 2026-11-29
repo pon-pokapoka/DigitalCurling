@@ -6,11 +6,13 @@
 namespace digitalcurling {
 
 /// \brief  DigitalCurlingライブラリのバージョン
+/// \note   This fork reports its own release line, `yoshi-vX.Y.Z` (matching its
+///         `yoshi-v*` tags), so it can't be mistaken for upstream's `dc_vX.Y.Z`.
 constexpr Version LibraryVersion(
     @digitalcurling_VERSION_MAJOR@,
     @digitalcurling_VERSION_MINOR@,
     @digitalcurling_VERSION_PATCH@,
-    "dc_"
+    "yoshi-"
 );
 
 } // namespace digitalcurling
